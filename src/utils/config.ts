@@ -267,7 +267,64 @@ const templateConfig: TemplateConfig = {
       title: "Privacy Policy",
       description: "Privacy Policy",
     },
-    content: "This policy is hosted externally: [Privacy Policy](https://calm-bubblegum-2acff2.netlify.app/)"  },
+    content: `# Privacy Policy
+
+Effective date: December 16, 2026
+
+Adulting 101: Life Skills App ("Adulting 101" or "the app") is provided by Mihiretu Jackson, an independent developer. This policy explains what information the app handles, what is shared with the services that help run it, and how to contact us.
+
+## No account required
+
+Adulting 101 does not require an account or sign-up. We do not ask for your name, email address, or password to use the app.
+
+## Information stored on your device
+
+Your profile details, streaks, progress, completed tips, and reminders are stored on your device. This on-device information is used to personalize your experience in the app, such as showing your daily tip, timeline, and reminders. Deleting the app removes this on-device information from your device.
+
+## Anonymous usage signals
+
+We use TelemetryDeck to understand how the app is used and to improve it. TelemetryDeck receives anonymous usage signals, such as event names (for example, that the app was opened) and a hashed per-install identifier. We do not send your name, email address, or Apple's advertising identifier (IDFA) to TelemetryDeck.
+
+You can read more in [TelemetryDeck's privacy information](https://telemetrydeck.com/privacy/).
+
+## Advertising
+
+Adulting 101 shows ads served by Google AdMob. According to Google's disclosure guidance for the Google Mobile Ads SDK, Google may collect information such as device or advertising identifiers, advertising data (such as ads you have seen), product interactions (such as app launches, taps, and video views), crash logs, performance data, and coarse location, including location derived from your IP address. Google uses this information for purposes such as serving and measuring ads and analytics.
+
+The app does not show Apple's App Tracking Transparency prompt, and ads are served as non-personalized ads. You can learn more in the [Google Privacy Policy](https://policies.google.com/privacy) and [Google's AdMob data disclosure guidance](https://developers.google.com/admob/ios/data-disclosure).
+
+## How information is used
+
+Information handled by the app and the services above is used to:
+
+- Provide the app's features, including daily tips, reminders, streaks, and progress tracking
+- Serve and measure advertising
+- Understand anonymous usage patterns and improve the app
+- Diagnose crashes and performance problems
+
+We do not sell your personal information.
+
+## Data retention and deletion
+
+On-device profile, streak, progress, and reminder information stays on your device until you delete it in the app, where that option is available, or delete the app. Anonymous usage signals and advertising-related information are retained by TelemetryDeck and Google under their own policies, linked above.
+
+Because Adulting 101 has no accounts, we generally cannot identify or delete anonymous signals tied to a specific person. If you have a privacy question or request, contact us using the email below and we will help where we can.
+
+## Children
+
+Adulting 101 is a life-skills app intended for a general adult audience and is not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided personal information through the app, contact us and we will take appropriate steps.
+
+## Changes to this policy
+
+We may update this policy when the app or the services it uses change. When we do, we will update the effective date at the top of this page. Continued use of the app after an update means you accept the updated policy.
+
+## Contact
+
+Questions about this policy or Adulting 101 privacy can be sent to:
+
+mihiretujackson@gmail.com
+`,
+  },
   cookiesPolicy: {
     seo: {
       title: "Cookies Policy - Mobile App Landing Template",
@@ -504,7 +561,7 @@ We reserve the right, but not the obligation, to: (1) monitor the Services for v
 
 **11. PRIVACY POLICY**
 
-We care about data privacy and security. Please review our Privacy Policy: idyllic-torrone-20da03.netlify.app. By using the Services, you agree to be bound by our Privacy Policy, which is incorporated into these Legal Terms. Please be advised the Services are hosted in the United States. If you access the Services from any other region of the world with laws or other requirements governing personal data collection, use, or disclosure that differ from applicable laws in the United States, then through your continued use of the Services, you are transferring your data to the United States, and you expressly consent to have your data transferred to and processed in the United States.
+We care about data privacy and security. Please review our Privacy Policy: https://adulting101-landing-page.vercel.app/privacy-policy. By using the Services, you agree to be bound by our Privacy Policy, which is incorporated into these Legal Terms. Please be advised the Services are hosted in the United States. If you access the Services from any other region of the world with laws or other requirements governing personal data collection, use, or disclosure that differ from applicable laws in the United States, then through your continued use of the Services, you are transferring your data to the United States, and you expressly consent to have your data transferred to and processed in the United States.
 
 **12. TERM AND TERMINATION**
 
